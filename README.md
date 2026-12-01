@@ -24,14 +24,7 @@
 
 ## ⚡ About me
 
-```cpp
-struct Davi {
-  const char* course   = "Control & Automation Engineering @ IFSP";
-  const char* passions = "Electronics, embedded systems, automation, networks, security";
-  const char* now      = "ESP8266, embedded firmware, distributed systems";
-  const char* field    = "CCTV, access control, network infrastructure";
-};
-```
+I'm a **Control and Automation Engineering student** at [IFSP](https://www.ifsp.edu.br/), passionate about **electronics, embedded systems, automation, networks and security systems**. I like building things that live close to the hardware — from custom firmware on microcontrollers to the networks that connect them.
 
 ### 🛠️ Experience
 
