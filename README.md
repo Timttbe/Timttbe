@@ -1,70 +1,18 @@
-<!-- Header -->
 <p align="center">
   <img src="assets/header.svg" alt="Davi Han Ko" width="100%" />
 </p>
 
-<h3 align="center">
-  <img src="https://media.tenor.com/U40Pffh-rBgAAAAj/%E7%BF%BB%E6%BB%BE%E7%99%BD%E8%B2%93-%E7%BF%BB%E6%BB%BE.gif" width="28" alt="" />
-  Hi, I'm Davi
-  <img src="https://media.tenor.com/U40Pffh-rBgAAAAj/%E7%BF%BB%E6%BB%BE%E7%99%BD%E8%B2%93-%E7%BF%BB%E6%BB%BE.gif" width="28" alt="" />
-</h3>
+[LinkedIn](https://linkedin.com/in/davi-han-ko-42515325b) · [Email](mailto:davihanko@gmail.com) · [Discord](https://discord.com/users/639221299469877249)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=00B4D8&center=true&vCenter=true&width=540&height=32&lines=Embedded+firmware+%26+distributed+systems;ESP8266+%C2%B7+ESP-NOW+%C2%B7+UDP+mesh+networks;CCTV+%C2%B7+Access+control+%C2%B7+Networking" alt="Typing SVG" />
-</p>
+I'm a Control and Automation Engineering student at [IFSP](https://www.ifsp.edu.br/). Most of what I build runs on ESP8266 boards: firmware for door interlocks, small wireless networks and the web pages that control them. Outside of code I work hands-on with CCTV, access control and network infrastructure.
 
-<p align="center">
-  <a href="https://linkedin.com/in/davi-han-ko-42515325b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:davihanko@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://discord.com/users/639221299469877249"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Timttbe&label=Profile%20views&color=00B4D8&style=for-the-badge" alt="Profile views" />
-</p>
+**Right now**
+- Writing firmware for a distributed interlock system
+- Growing ESP-NOW and UDP networks with ESP8266 devices
+- Building local web interfaces to monitor and control devices
 
----
+<img src="https://skillicons.dev/icons?i=cpp,c,arduino&theme=dark" alt="C++, C, Arduino" />
 
-## About me
-
-I'm a **Control and Automation Engineering student** at [IFSP](https://www.ifsp.edu.br/), passionate about **electronics, embedded systems, automation, networks and security systems**.
-
-### Experience
-
-- Currently working with **ESP8266, embedded firmware, and distributed systems**
-- Building **microcontroller projects, custom protocols, and automation infrastructure**
-- Practical experience with **CCTV, access control systems, and network infrastructure**
-- Hands-on background configuring and maintaining **NVRs, DVRs, cameras, facial recognition systems, access control software, and structured cabling**
-
-### Current focus
-
-- Developing **custom firmware for distributed interlock and automation systems**
-- Expanding **ESP-NOW and UDP-based mesh networks** with ESP8266 devices
-- Building **embedded web interfaces** to monitor and control devices locally
-
----
-
-## Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,arduino&theme=dark" alt="Tech stack" />
-</p>
-
----
-
-## GitHub stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Timttbe&theme=dark&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Timttbe&theme=github_dark" alt="GitHub stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Timttbe&theme=github_dark" alt="Top languages by commit" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Timttbe?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-00B4D8?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-</p>
-
-<!-- Footer -->
 <p align="center">
   <img src="assets/footer.svg" alt="" width="100%" />
 </p>
