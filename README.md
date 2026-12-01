@@ -51,7 +51,7 @@ struct Davi {
 ## 🧰 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,arduino,js,ts,html,css,git&theme=dark&perline=9" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,arduino&theme=dark" alt="Tech stack" />
 </p>
 
 ---
