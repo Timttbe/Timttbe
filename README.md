@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00B4D8&height=190&section=header&text=Davi%20Han%20Ko&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Control%20%26%20Automation%20Engineering%20%C2%B7%20IFSP&descSize=16&descAlignY=58" alt="Davi Han Ko" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00B4D8&height=190&section=header&text=Davi%20Han%20Ko&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Control%20and%20Automation%20Engineering%20%C2%B7%20IFSP&descSize=16&descAlignY=58" alt="Davi Han Ko" width="100%" />
 </p>
 
 <h3 align="center">
@@ -63,8 +63,8 @@ struct Davi {
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-fork-orpin.vercel.app/api?username=Timttbe&show_icons=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats-fork-orpin.vercel.app/api/top-langs/?username=Timttbe&layout=compact&hide_border=true&bg_color=0D1117&title_color=00B4D8&text_color=C9D1D9" alt="Top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Timttbe&theme=github_dark" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Timttbe&theme=github_dark" alt="Top languages by commit" />
 </p>
 
 <p align="center">
