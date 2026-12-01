@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00B4D8&height=190&section=header&text=Davi%20Han%20Ko&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Control%20and%20Automation%20Engineering%20%C2%B7%20IFSP&descSize=16&descAlignY=58" alt="Davi Han Ko" width="100%" />
+  <img src="assets/header.svg" alt="Davi Han Ko" width="100%" />
 </p>
 
 <h3 align="center">
@@ -22,18 +22,18 @@
 
 ---
 
-## ⚡ About me
+## About me
 
-I'm a **Control and Automation Engineering student** at [IFSP](https://www.ifsp.edu.br/), passionate about **electronics, embedded systems, automation, networks and security systems**. I like building things that live close to the hardware — from custom firmware on microcontrollers to the networks that connect them.
+I'm a **Control and Automation Engineering student** at [IFSP](https://www.ifsp.edu.br/), passionate about **electronics, embedded systems, automation, networks and security systems**.
 
-### 🛠️ Experience
+### Experience
 
 - Currently working with **ESP8266, embedded firmware, and distributed systems**
 - Building **microcontroller projects, custom protocols, and automation infrastructure**
 - Practical experience with **CCTV, access control systems, and network infrastructure**
 - Hands-on background configuring and maintaining **NVRs, DVRs, cameras, facial recognition systems, access control software, and structured cabling**
 
-### 🎯 Current focus
+### Current focus
 
 - Developing **custom firmware for distributed interlock and automation systems**
 - Expanding **ESP-NOW and UDP-based mesh networks** with ESP8266 devices
@@ -41,7 +41,7 @@ I'm a **Control and Automation Engineering student** at [IFSP](https://www.ifsp.
 
 ---
 
-## 🧰 Tech stack
+## Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,arduino&theme=dark" alt="Tech stack" />
@@ -49,7 +49,7 @@ I'm a **Control and Automation Engineering student** at [IFSP](https://www.ifsp.
 
 ---
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Timttbe&theme=dark&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8" alt="GitHub streak" />
@@ -66,5 +66,5 @@ I'm a **Control and Automation Engineering student** at [IFSP](https://www.ifsp.
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,100:0D1117&height=110&section=footer" alt="footer" width="100%" />
+  <img src="assets/footer.svg" alt="" width="100%" />
 </p>
