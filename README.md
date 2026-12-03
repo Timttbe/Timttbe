@@ -13,6 +13,15 @@ I'm a Control and Automation Engineering student at [IFSP](https://www.ifsp.edu.
 - A screen that follows people's eye height, using an ESP32-S3 camera and a motor
 - At college: state-space control in MATLAB/Simulink
 
+**Recently updated**
+<!-- RECENT_PROJECTS:START -->
+- [Interlock-Automation](https://github.com/Timttbe/Interlock-Automation) · Nov 2026
+- [Automa-o-PdV](https://github.com/Timttbe/Automa-o-PdV) · Aug 2026
+- [Project-Services-Watchdog](https://github.com/Timttbe/Project-Services-Watchdog) · May 2026
+- [Drive-Folder-Auto-Delete](https://github.com/Timttbe/Drive-Folder-Auto-Delete) · May 2026
+- [ESP-Intelbras](https://github.com/Timttbe/ESP-Intelbras) · May 2026
+<!-- RECENT_PROJECTS:END -->
+
 <img src="https://skillicons.dev/icons?i=cpp,c,arduino&theme=dark" alt="C++, C, Arduino" />
 
 <p align="center">
