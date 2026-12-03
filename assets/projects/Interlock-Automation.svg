@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="130" viewBox="0 0 420 130">
+  <title>Interlock-Automation</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0E3B4D"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="1" y="1" width="418" height="128" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="420" height="130" fill="url(#bg)"/>
+    <path d="M0 118 Q52 110 105 118 T210 118 T315 118 T420 118 V130 H0 Z" fill="#0096C7" fill-opacity="0.35"/>
+  </g>
+  <rect x="1" y="1" width="418" height="128" rx="10" fill="none" stroke="#00B4D8" stroke-opacity="0.45"/>
+  <g transform="translate(386 34) scale(0.8)">
+    <path d="M-15 -7 L-23 -14 L-12 -11 Z" fill="#F2B705"/>
+    <ellipse cx="0" cy="-4" rx="15" ry="9" fill="#FFD23F"/>
+    <ellipse cx="-2" cy="-6" rx="7" ry="4" fill="#F2B705"/>
+    <circle cx="9" cy="-17" r="7" fill="#FFD23F"/>
+    <path d="M15 -19 L23 -16.5 L15 -14 Z" fill="#FF8C1A"/>
+    <circle cx="11" cy="-19" r="1.4" fill="#1A1A1A"/>
+  </g>
+  <text x="20" y="36" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700">Interlock-Automation</text>
+  <text x="20" y="62" fill="#FFFFFF" fill-opacity="0.8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Two-door security interlock with three ESP32</text>
+  <text x="20" y="81" fill="#FFFFFF" fill-opacity="0.8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">boards, face readers and a web page per board</text>
+  <circle cx="26" cy="104" r="5" fill="#f34b7d"/>
+  <text x="37" y="108" fill="#FFFFFF" fill-opacity="0.85" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">C++</text>
+  <text x="400" y="108" text-anchor="end" fill="#FFFFFF" fill-opacity="0.6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Updated Nov 2026</text>
+</svg>

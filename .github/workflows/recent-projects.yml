@@ -14,19 +14,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Update the recent projects list
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build the recent projects cards
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash .github/scripts/recent-projects.sh
+        run: node .github/scripts/recent-projects.mjs
 
-      - name: Commit if the list changed
+      - name: Commit if anything changed
         run: |
-          if git diff --quiet README.md; then
+          if [ -z "$(git status --porcelain README.md assets/projects)" ]; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/projects
           git commit -m "Update recent projects"
           git push
