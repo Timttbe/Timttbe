@@ -15,11 +15,14 @@ I'm a Control and Automation Engineering student at [IFSP](https://www.ifsp.edu.
 
 **Recently updated**
 <!-- RECENT_PROJECTS:START -->
-- [Interlock-Automation](https://github.com/Timttbe/Interlock-Automation) · Nov 2026
-- [Automa-o-PdV](https://github.com/Timttbe/Automa-o-PdV) · Aug 2026
-- [Project-Services-Watchdog](https://github.com/Timttbe/Project-Services-Watchdog) · May 2026
-- [Drive-Folder-Auto-Delete](https://github.com/Timttbe/Drive-Folder-Auto-Delete) · May 2026
-- [ESP-Intelbras](https://github.com/Timttbe/ESP-Intelbras) · May 2026
+<p align="center">
+  <a href="https://github.com/Timttbe/Interlock-Automation"><img src="assets/projects/Interlock-Automation.svg" alt="Interlock-Automation" width="49%" /></a>
+  <a href="https://github.com/Timttbe/Automa-o-PdV"><img src="assets/projects/Automa-o-PdV.svg" alt="Automa-o-PdV" width="49%" /></a>
+  <a href="https://github.com/Timttbe/Project-Services-Watchdog"><img src="assets/projects/Project-Services-Watchdog.svg" alt="Project-Services-Watchdog" width="49%" /></a>
+  <a href="https://github.com/Timttbe/Drive-Folder-Auto-Delete"><img src="assets/projects/Drive-Folder-Auto-Delete.svg" alt="Drive-Folder-Auto-Delete" width="49%" /></a>
+  <a href="https://github.com/Timttbe/Project-Nexus"><img src="assets/projects/Project-Nexus.svg" alt="Project-Nexus" width="49%" /></a>
+  <a href="https://github.com/Timttbe/Project-Dimmer"><img src="assets/projects/Project-Dimmer.svg" alt="Project-Dimmer" width="49%" /></a>
+</p>
 <!-- RECENT_PROJECTS:END -->
 
 <img src="https://skillicons.dev/icons?i=cpp,c,arduino&theme=dark" alt="C++, C, Arduino" />
