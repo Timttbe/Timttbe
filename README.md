@@ -17,7 +17,7 @@ I'm a Control and Automation Engineering student at [IFSP](https://www.ifsp.edu.
 <!-- RECENT_PROJECTS:START -->
 <p align="center">
   <a href="https://github.com/Timttbe/Interlock-Automation"><img src="assets/projects/Interlock-Automation.svg" alt="Interlock-Automation" width="49%" /></a>
-  <a href="https://github.com/Timttbe/Automa-o-PdV"><img src="assets/projects/Automa-o-PdV.svg" alt="Automa-o-PdV" width="49%" /></a>
+  <a href="https://github.com/Timttbe/PDV-Automation"><img src="assets/projects/PDV-Automation.svg" alt="PDV-Automation" width="49%" /></a>
   <a href="https://github.com/Timttbe/Project-Services-Watchdog"><img src="assets/projects/Project-Services-Watchdog.svg" alt="Project-Services-Watchdog" width="49%" /></a>
   <a href="https://github.com/Timttbe/Drive-Folder-Auto-Delete"><img src="assets/projects/Drive-Folder-Auto-Delete.svg" alt="Drive-Folder-Auto-Delete" width="49%" /></a>
   <a href="https://github.com/Timttbe/Project-Nexus"><img src="assets/projects/Project-Nexus.svg" alt="Project-Nexus" width="49%" /></a>
